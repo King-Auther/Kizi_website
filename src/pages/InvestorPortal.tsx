@@ -285,6 +285,12 @@ const InvestorPortal: React.FC = () => {
 
   const scrutinizerReports: { name: string; date: string; size: string; url: string }[] = [
     {
+      name: "Scrutinizer Report",
+      date: '2026',
+      size: 'PDF',
+      url: '/pdf_links/Scrutinizer report.pdf'
+    },
+    {
       name: "E-voting Scrutinizer Report - 2025",
       date: '2025',
       size: 'PDF',
@@ -1321,7 +1327,7 @@ const InvestorPortal: React.FC = () => {
                     <div className="text-gray-700 mb-2">Official outcome of the Extraordinary General Meeting.</div>
                     <div className="text-xs text-gray-500 mb-2">Published: December 2026</div>
                     <div className="flex items-center gap-4">
-                      <a href="/pdf_links/Outcome of EGM11.pdf" className="flex items-center text-red-600 hover:underline text-sm" target="_blank" rel="noopener noreferrer">
+                      <a href="/pdf_links/Outcome of EGM 11.pdf" className="flex items-center text-red-600 hover:underline text-sm" target="_blank" rel="noopener noreferrer">
                         <FileText className="h-5 w-5 mr-1" /> View PDF
                       </a>
                     </div>
@@ -1827,6 +1833,23 @@ const InvestorPortal: React.FC = () => {
               <div className="bg-white rounded-lg shadow-md p-8 flex flex-col items-center justify-center min-h-[300px]">
                 <h2 className="text-2xl font-bold text-primary-900 mb-4">Voting Results</h2>
                 <div className="w-full max-w-xl">
+                  <div className="border rounded-lg p-6 flex flex-col md:flex-row items-center justify-between bg-gradient-to-r from-pink-50 to-pink-100 shadow hover:shadow-lg transition mb-4">
+                    <div className="flex items-center mb-4 md:mb-0">
+                      <FileText className="h-10 w-10 text-pink-400 mr-4" />
+                      <div>
+                        <h3 className="font-semibold text-lg text-gray-900">Scrutinizer Report</h3>
+                        <p className="text-sm text-gray-600">Scrutinizer's report for the voting results.</p>
+                      </div>
+                    </div>
+                    <a
+                      href="/pdf_links/Scrutinizer report.pdf"
+                      className="inline-flex items-center gap-2 px-4 py-2 bg-pink-500 text-white rounded hover:bg-pink-600 transition text-sm font-semibold shadow"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      <FileText className="h-5 w-5 mr-1" /> View PDF
+                    </a>
+                  </div>
                   <div className="border rounded-lg p-6 flex flex-col md:flex-row items-center justify-between bg-gradient-to-r from-pink-50 to-pink-100 shadow hover:shadow-lg transition mb-4">
                     <div className="flex items-center mb-4 md:mb-0">
                       <FileText className="h-10 w-10 text-pink-400 mr-4" />

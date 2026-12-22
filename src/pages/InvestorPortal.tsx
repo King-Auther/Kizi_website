@@ -285,6 +285,12 @@ const InvestorPortal: React.FC = () => {
 
   const scrutinizerReports: { name: string; date: string; size: string; url: string }[] = [
     {
+      name: "Scrutiniser Report for the Corrigendum to the Notice of 09th EGM",
+      date: '2026',
+      size: 'PDF',
+      url: "/pdf_links/SCRUTINIZER'S REPORT_Signed.pdf"
+    },
+    {
       name: "Scrutinizer Report",
       date: '2026',
       size: 'PDF',

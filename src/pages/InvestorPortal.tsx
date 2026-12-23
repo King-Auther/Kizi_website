@@ -291,12 +291,6 @@ const InvestorPortal: React.FC = () => {
       url: "/pdf_links/SCRUTINIZER'S REPORT_Signed.pdf"
     },
     {
-      name: "Scrutinizer Report",
-      date: '2026',
-      size: 'PDF',
-      url: '/pdf_links/Scrutinizer report.pdf'
-    },
-    {
       name: "E-voting Scrutinizer Report - 2025",
       date: '2025',
       size: 'PDF',
@@ -1783,6 +1777,23 @@ const InvestorPortal: React.FC = () => {
                 <div className="space-y-6">
                   <div className="border rounded-lg p-4 shadow hover:bg-gray-50 transition">
                     <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-2 mb-2">
+                      <span className="font-bold text-primary-900 text-lg">CORRIGENDUM TO THE NOTICE OF 09TH EGM</span>
+                      <span className="inline-block bg-blue-100 text-blue-800 text-xs font-semibold px-2 py-1 rounded">Notice</span>
+                    </div>
+                    <div className="text-gray-700 mb-2">Corrigendum to the notice of the 09th Extraordinary General Meeting.</div>
+                    <div className="flex items-center gap-4">
+                      <a
+                        href="/pdf_links/E-Notice_sd.pdf"
+                        className="flex items-center text-red-600 hover:underline text-sm"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        <FileText className="h-5 w-5 mr-1" /> View PDF
+                      </a>
+                    </div>
+                  </div>
+                  <div className="border rounded-lg p-4 shadow hover:bg-gray-50 transition">
+                    <div className="flex flex-col md:flex-row md:items-center md:justify-between gap-2 mb-2">
                       <span className="font-bold text-primary-900 text-lg">Notice - KIZI</span>
                       <span className="inline-block bg-blue-100 text-blue-800 text-xs font-semibold px-2 py-1 rounded">Notice</span>
                     </div>
@@ -1839,23 +1850,6 @@ const InvestorPortal: React.FC = () => {
               <div className="bg-white rounded-lg shadow-md p-8 flex flex-col items-center justify-center min-h-[300px]">
                 <h2 className="text-2xl font-bold text-primary-900 mb-4">Voting Results</h2>
                 <div className="w-full max-w-xl">
-                  <div className="border rounded-lg p-6 flex flex-col md:flex-row items-center justify-between bg-gradient-to-r from-pink-50 to-pink-100 shadow hover:shadow-lg transition mb-4">
-                    <div className="flex items-center mb-4 md:mb-0">
-                      <FileText className="h-10 w-10 text-pink-400 mr-4" />
-                      <div>
-                        <h3 className="font-semibold text-lg text-gray-900">Scrutinizer Report</h3>
-                        <p className="text-sm text-gray-600">Scrutinizer's report for the voting results.</p>
-                      </div>
-                    </div>
-                    <a
-                      href="/pdf_links/Scrutinizer report.pdf"
-                      className="inline-flex items-center gap-2 px-4 py-2 bg-pink-500 text-white rounded hover:bg-pink-600 transition text-sm font-semibold shadow"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      <FileText className="h-5 w-5 mr-1" /> View PDF
-                    </a>
-                  </div>
                   <div className="border rounded-lg p-6 flex flex-col md:flex-row items-center justify-between bg-gradient-to-r from-pink-50 to-pink-100 shadow hover:shadow-lg transition mb-4">
                     <div className="flex items-center mb-4 md:mb-0">
                       <FileText className="h-10 w-10 text-pink-400 mr-4" />
